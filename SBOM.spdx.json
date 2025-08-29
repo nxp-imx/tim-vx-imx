@@ -1,0 +1,80 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2025-08-24T08:20:12Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.20"
+  },
+  "name": "tim-vx-imx-LF_6.12.34_2.1.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/3af67bb0-f2e8-4e32-9414-07cf054ecd39",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-3af67bb0-f2e8-4e32-9414-07cf054ecd39",
+      "name": "tim-vx-imx",
+      "versionInfo": "LF_6.12.34_2.1.0",
+      "licenseConcluded": "(MIT)",
+      "licenseDeclared": "(MIT)",
+      "downloadLocation": "https://github.com/nxp-imx/tim-vx-imx -b lf-6.12.34-2.1.0",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-de0e8fec-878e-4512-ac7b-874079c75bb5",
+      "name": "VeriSilicon/TIM-VX",
+      "versionInfo": "20240729-snapshot-fcdf223d",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: verisilicon",
+      "supplier": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/verisilicon/tim-vx@fcdf223d06b0a70ea564794b19bbe2250a38c10d",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "OTHER",
+          "referenceLocator": "19aae3cd-eced-4697-a57f-7768914e4291",
+          "referenceType": "BlackDuck-ComponentOrigin"
+        }
+      ],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-ec1f3eb3-e46a-46f8-aa54-7e76cdba818b",
+      "name": "VeriSilicon/TIM-VX",
+      "versionInfo": "v1.2.6",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: VeriSilicon/TIM-VX",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-3af67bb0-f2e8-4e32-9414-07cf054ecd39"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3af67bb0-f2e8-4e32-9414-07cf054ecd39",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-ec1f3eb3-e46a-46f8-aa54-7e76cdba818b"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-3af67bb0-f2e8-4e32-9414-07cf054ecd39",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-de0e8fec-878e-4512-ac7b-874079c75bb5"
+    }
+  ]
+}
