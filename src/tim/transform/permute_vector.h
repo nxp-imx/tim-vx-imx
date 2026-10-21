@@ -29,6 +29,7 @@
 #include <memory>
 #include <vector>
 #include <string>
+#include <cstdint>
 
 namespace tim {
 namespace transform {

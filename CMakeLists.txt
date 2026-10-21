@@ -19,7 +19,7 @@ option(TIM_VX_ENABLE_TENSOR_CACHE       "Enable tensor cache for const tensor"  
 option(TIM_VX_ENABLE_API_TRACE          "Enable trace and replay of graph apis" OFF)
 option(TIM_VX_ENABLE_NODE_TRACE         "Enable node trace support"             OFF)
 
-set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_POSITION_INDEPENDENT_CODE ON)
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -Werror")
 set(CONFIG "" CACHE STRING "Target Platform")
