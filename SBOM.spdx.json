@@ -1,0 +1,52 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "2026-11-15T12:55:34Z",
+    "creators": [
+      "Organization: NXP"
+    ],
+    "licenseListVersion": "3.28"
+  },
+  "name": "tim-vx-imx-lf-6.18.54-2.2.0",
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://nxp.com/spdx/a7e06a19-48c7-4773-993c-1b48ad11cad5",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-package-a7e06a19-48c7-4773-993c-1b48ad11cad5",
+      "name": "tim-vx-imx",
+      "versionInfo": "lf-6.18.54-2.2.0",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "downloadLocation": "https://github.com/nxp-imx/tim-vx-imx -b lf-6.18.54-2.2.0",
+      "originator": "Organization: NXP",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    },
+    {
+      "SPDXID": "SPDXRef-package-08e39a9b-35fc-42c2-b23a-0d91b630346b",
+      "name": "KhronosGroup/OpenVX-Registry",
+      "versionInfo": "1.0",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: KhronosGroup/OpenVX-Registry",
+      "supplier": "NOASSERTION",
+      "externalRefs": [],
+      "filesAnalyzed": false
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-package-a7e06a19-48c7-4773-993c-1b48ad11cad5"
+    },
+    {
+      "spdxElementId": "SPDXRef-package-a7e06a19-48c7-4773-993c-1b48ad11cad5",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-package-08e39a9b-35fc-42c2-b23a-0d91b630346b"
+    }
+  ]
+}
